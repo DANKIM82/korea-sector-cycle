@@ -3,6 +3,11 @@
 한국 주요 섹터의 **경기 사이클 위치**를 한 장에 시각화한 단일 파일 HTML 대시보드입니다.
 각 섹터를 사이클 곡선 위에 배치하고, 노드를 클릭하면 **4축 판별표**와 **롱/숏 페어 아이디어**를 함께 보여줍니다.
 
+### ▶ [바로 보기 (Live Demo)](https://htmlpreview.github.io/?https://github.com/DANKIM82/korea-sector-cycle/blob/main/korea_sector_cycle_map.html)
+
+> 위 링크를 클릭하면 렌더링된 대시보드를 브라우저에서 바로 확인할 수 있습니다.
+> (`htmlpreview.github.io` 경유 · 설치 불필요)
+
 > 기준 시점: **2026년 7월** · 분기 갱신
 
 ## 개요
@@ -39,7 +44,11 @@
 
 ## 사용법
 
-별도 설치나 서버가 필요 없습니다. 파일을 브라우저에서 열기만 하면 됩니다.
+별도 설치나 서버가 필요 없습니다.
+
+**① 온라인에서 바로 보기** — [▶ 바로 보기 (Live Demo)](https://htmlpreview.github.io/?https://github.com/DANKIM82/korea-sector-cycle/blob/main/korea_sector_cycle_map.html)
+
+**② 로컬에서 열기** — 저장소를 클론한 뒤 파일을 브라우저에서 열기만 하면 됩니다.
 
 ```bash
 # 저장소 클론
@@ -50,6 +59,10 @@ cd korea-sector-cycle
 start korea_sector_cycle_map.html   # Windows
 open korea_sector_cycle_map.html    # macOS
 ```
+
+> **더 깔끔한 URL을 원하면 — GitHub Pages**
+> 저장소 `Settings → Pages → Branch: main / root` 로 설정하면
+> `https://dankim82.github.io/korea-sector-cycle/korea_sector_cycle_map.html` 에서 바로 렌더링됩니다.
 
 ## 데이터 갱신
 
